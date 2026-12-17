@@ -1,0 +1,2 @@
+# Publie le dossier .well-known (Jekyll ignore sinon les dossiers en point).
+include: [".well-known"]
